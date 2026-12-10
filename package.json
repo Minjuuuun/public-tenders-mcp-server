@@ -1,0 +1,43 @@
+{
+  "name": "public-tenders-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for UK Find a Tender / Contracts Finder, EU TED public procurement notices, and DAAD / Erasmus Mundus scholarships via Apify.",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "public-tenders-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test_smoke.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "apify",
+    "public-tenders",
+    "procurement",
+    "uk-tenders",
+    "eu-ted",
+    "cpv",
+    "scholarships",
+    "daad",
+    "erasmus-mundus",
+    "claude",
+    "cursor"
+  ],
+  "author": "kdata-works",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Minjuuuun/public-tenders-mcp-server.git"
+  },
+  "homepage": "https://apify.com/kdata-works",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
